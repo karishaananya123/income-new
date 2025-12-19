@@ -1,0 +1,17 @@
+Experiment,F1_Score
+LogisticRegression_PCA-False_Tuned-False,0.48232965790217697
+LogisticRegression_PCA-False_Tuned-True,0.4827586206896552
+LogisticRegression_PCA-True_Tuned-False,0.3724053724053724
+LogisticRegression_PCA-True_Tuned-True,0.3724053724053724
+RandomForest_PCA-False_Tuned-False,0.6001453136352628
+RandomForest_PCA-False_Tuned-True,0.5914396887159533
+RandomForest_PCA-True_Tuned-False,0.5521126760563381
+RandomForest_PCA-True_Tuned-True,0.5632798573975044
+SVM_PCA-False_Tuned-False,0.5866525982590346
+SVM_PCA-False_Tuned-True,0.6105534105534105
+SVM_PCA-True_Tuned-False,0.512229406803486
+SVM_PCA-True_Tuned-True,0.5225075945871306
+GradientBoosting_PCA-False_Tuned-False,0.6293387382822396
+GradientBoosting_PCA-False_Tuned-True,0.6406796601699151
+GradientBoosting_PCA-True_Tuned-False,0.5126806653940551
+GradientBoosting_PCA-True_Tuned-True,0.5262590896848909
